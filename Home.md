@@ -34,8 +34,4 @@ The Library Management System project is a C++ application designed to manage bo
 
 ## Contributions
 
-Contributions to enhance existing features or add new ones are welcome! Please follow the contribution guidelines outlined in the repository.
-
-## Acknowledgments
-
-Thanks to contributors and open-source libraries that may be utilized in future enhancements.
+Contributions to enhance existing features or add new ones are welcome!
